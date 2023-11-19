@@ -5,9 +5,10 @@ Ik ben begonnen met een eerste schets waarbij ik een animatie liet zien, maar aa
 Nadat ik dat heb gedaan heb ik een breakdownschets ervan gemaakt. Ik heb de codeer elementen erbij geschreven 
 
 Bijvoorbeeld:
-* P
-* IMG
+* p
+* img
 * Flexbox
+* Clip Path
 
 
 ## Eindresultaat
