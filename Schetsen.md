@@ -7,8 +7,8 @@ Nadat ik dat heb gedaan heb ik een breakdownschets ervan gemaakt. Ik heb de code
 Bijvoorbeeld:
 * p
 * img
-* Flexbox
-* Clip Path
+* flexbox
+* clip path
 
 
 ## Eindresultaat
