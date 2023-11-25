@@ -9,6 +9,7 @@ Bijvoorbeeld:
 * img
 * flexbox
 * clip path
+* text-shadow
 
 
 ## Eindresultaat
