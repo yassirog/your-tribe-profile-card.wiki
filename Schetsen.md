@@ -10,6 +10,7 @@ Bijvoorbeeld:
 * flexbox
 * clip path
 * text-shadow
+* h1
 
 
 ## Eindresultaat
